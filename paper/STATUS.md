@@ -1,16 +1,16 @@
 # Paper-Trading Status (KEIN echtes Geld)
 
 Strategie: Long/Short Cross-Coin-Momentum (14 Tage, Top 2 long / Flop 2 short, woechentlich Montag)
-Stand: 2026-11-29 10:27 UTC | Preisquelle: binanceus | Laufzeit: 52.8 Tage
+Stand: 2026-11-29 19:16 UTC | Preisquelle: binanceus | Laufzeit: 53.1 Tage
 
-**Eigenkapital: 9,862.91 USDT (Start 10,000) = -1.37%**
+**Eigenkapital: 9,802.69 USDT (Start 10,000) = -1.97%**
 
 | Coin | Seite | Volumen |
 |---|---|---|
-| XRP | LONG | 2,519 USDT |
-| DOGE | SHORT | -2,558 USDT |
-| LINK | LONG | 2,604 USDT |
-| LTC | SHORT | -2,721 USDT |
+| XRP | LONG | 2,607 USDT |
+| DOGE | SHORT | -2,692 USDT |
+| LINK | LONG | 2,675 USDT |
+| LTC | SHORT | -2,805 USDT |
 
 Letztes Rebalancing: 2026-11-23 | Ranking (14T-Rendite %): {'LINK': -15.1, 'XRP': -16.4, 'AVAX': -16.4, 'ADA': -17.3, 'BTC': -18.1, 'SOL': -18.3, 'BNB': -18.3, 'ETH': -18.9, 'DOGE': -19.8, 'LTC': -20.6}
 
